@@ -1,8 +1,8 @@
 /* Данные салона и прайс. Цены — с прайс-листа салона, в донгах: [от, до]. */
 window.SALON = {
-  phone: "+84769992333",
-  phoneText: "+84769992333",
-  zalo: "https://zalo.me/+84769992333",
+  phone: "+84819007079",
+  phoneText: "+84819007079",
+  zalo: "https://zalo.me/+84819007079",
   instagram: "https://www.instagram.com/camhao_02/",
   threads: "https://www.threads.com/@camhao_02",
   facebook: "https://www.facebook.com/share/1C32NcV1jS/",
@@ -12,9 +12,9 @@ window.SALON = {
   open: 9 * 60,
   close: 20 * 60,
   reviews: 93,
-  reviewsUrl: "https://www.google.com/maps/place/Nail+%26+Spa+Hao+Aura/@12.2169116,109.1818336,17z/data=!4m8!3m7!1s0x31705d002b5d7917:0xce6678dd2a0f61c8!8m2!3d12.2169116!4d109.1818336!9m1!1b1",
+  reviewsUrl: "https://maps.app.goo.gl/P6f1erQFpNiP4ToEA",
   /* Когда подключим таблицу, сюда впишем адрес веб-приложения. */
-  endpoint: "https://new.abitstore.vn/zalo/sendMessageZalo/2/VietcareCo/ddbGAixbGB31ypK"
+  endpoint: ""
 };
 
 /* I(id, цена, фото, "ru|vi|en|ko" название, описание) */
