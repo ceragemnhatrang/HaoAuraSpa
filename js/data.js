@@ -14,7 +14,7 @@ window.SALON = {
   reviews: 93,
   reviewsUrl: "https://maps.app.goo.gl/P6f1erQFpNiP4ToEA",
   /* Когда подключим таблицу, сюда впишем адрес веб-приложения. */
-  endpoint: ""
+  endpoint: "https://new.abitstore.vn/zalo/sendMessageZalo/2/HaoAuraSpa/iIhH8wjUeqVKJAZ"
 };
 
 /* I(id, цена, фото, "ru|vi|en|ko" название, описание) */
